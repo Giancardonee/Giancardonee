@@ -3,7 +3,7 @@
 <p align="left">
   😄 Acá podés encontrar tanto proyectos personales como proyectos de la facultad <br>
   🌱 Cursando <em>Licenciatura en Sistemas</em> en la Facultad de Informática <em>UNLP</em> <br>
-  💻 Les dejo el Discord que hice con amigos, relacionado con las materias de la facultad: <br>
+  💻 Les dejo el Discord que hice con amigos y compañeros, relacionado con las materias de la facultad: <br>
   <a href="https://discord.gg/2MwfRcduGn">Invitación al Discord</a>
 </p>
 
