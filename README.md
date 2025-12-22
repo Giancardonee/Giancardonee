@@ -79,6 +79,11 @@
   <img width="270" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Giancardonee&repo=BD1&theme=midnight-purple&border_color=40E0D0&bg_color=2C003E&icon_color=F8D866&show_icons=false" alt="Repo de BD1" style="max-width: 100%;">
 </a>
 
+<a href="https://github.com/Giancardonee/CONCU">
+  <img width="270" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Giancardonee&repo=CONCU&theme=midnight-purple&border_color=40E0D0&bg_color=2C003E&icon_color=F8D866&show_icons=false" alt="Repo de CONCU" style="max-width: 100%;">
+</a>
+
+
 
 <p> En construccion </p>
 
@@ -119,10 +124,6 @@
   <img width="270" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Giancardonee&repo=Gestion-De-Expedientes&theme=midnight-purple&border_color=FFA500&bg_color=2C3E50&icon_color=F8F8FF&show_icons=true" alt="Gestion De Expedientes" style="max-width: 100%;">
 </a>
 
-
-<a href="https://github.com/Giancardonee/CONCU">
-  <img width="270" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Giancardonee&repo=CONCU&theme=midnight-purple&border_color=40E0D0&bg_color=2C003E&icon_color=F8D866&show_icons=false" alt="Repo de CONCU" style="max-width: 100%;">
-</a>
 
 
  
