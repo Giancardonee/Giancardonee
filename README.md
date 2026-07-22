@@ -98,15 +98,27 @@
   Proyectos en JAVA
 </h3>
 
-### 🚗 Swing y JDBC  
-<a href="https://github.com/Giancardonee/SistemaEstacionamiento">
-  <img width="270" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Giancardonee&repo=SistemaEstacionamiento&theme=midnight-purple&border_color=FFA500&bg_color=2C3E50&icon_color=F8F8FF&show_icons=true" alt="Sistema de Estacionamiento" style="max-width: 100%;">
+<h3 align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Logo" width="40" style="vertical-align: middle; margin-right: 10px;">
+  Spring Boot • Spring Security • Spring Data JPA • React
+</h3>
+
+<a href="https://github.com/Giancardonee/Gimnasio-Sportify">
+  <img width="270" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Giancardonee&repo=Gimnasio-Sportify&theme=midnight-purple&border_color=FFA500&bg_color=2C3E50&icon_color=F8F8FF&show_icons=true" alt="Sportify" style="max-width: 100%;">
 </a>
 
 ### <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original-wordmark.svg" alt="Spring Boot Logo" width="30" style="vertical-align: middle; margin-right: 10px;"> Spring Boot
 <a href="https://github.com/Giancardonee/API-PRODUCTOS">
   <img width="270" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Giancardonee&repo=API-PRODUCTOS&theme=midnight-purple&border_color=FFA500&bg_color=2C3E50&icon_color=F8F8FF&show_icons=true" alt="API PRODUCTOS" style="max-width: 100%;">
 </a>
+
+
+### 🚗 Swing y JDBC  
+<a href="https://github.com/Giancardonee/SistemaEstacionamiento">
+  <img width="270" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Giancardonee&repo=SistemaEstacionamiento&theme=midnight-purple&border_color=FFA500&bg_color=2C3E50&icon_color=F8F8FF&show_icons=true" alt="Sistema de Estacionamiento" style="max-width: 100%;">
+</a>
+
+
 
 
 <h3 align="center">
